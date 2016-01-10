@@ -76,3 +76,27 @@ a         [<x>]          - analy
 e         <string>       - edit comment
                          - コメントをつける
 ========  =============  ===========
+
+EXAMPLE
+--------
+
+::
+
+  $ ./spm -e ../gse/src/gse ../data/log
+  black(0/180)? j 86
+  black(86/180)? s
+  #86/180 white: P*6d
+  9 8 7 6 5 4 3 2 1
+  . . . . . . . n l  a
+  . r . . . g k . .  b
+  n . . . s p . p .  c
+  . b P p p s p . p  d
+  l . . R . . b . .  e
+  p P . . P . . . .  f
+  . . N . . P P . P  g
+  . . G . S . S K .  h
+  L . . . . G . N L  i
+  black: Px3 Gx1
+  white: Px2
+  
+  black(86/180)?
