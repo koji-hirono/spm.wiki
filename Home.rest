@@ -76,9 +76,13 @@ a         [<x>]          - analyze
 e         <string>       - edit comment
                          - コメントをつける
 S                        - start engine
+                         - エンジンの起動
 E                        - show engine
+                         - エンジンの状態を表示する
 o                        - set engine option
+                         - エンジンのオプションを設定する
 ========  =============  ===========
+
 
 EXAMPLE
 --------
