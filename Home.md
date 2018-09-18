@@ -94,8 +94,12 @@ COMMAND
 `s`
 - 局面を表示する
 
-### toggle board
-`t`
+### show SFEN
+`f`
+- 現在の局面をSFENで表示する
+
+### flip board
+`F`
 - 盤面を反転する
 
 ### analyze
